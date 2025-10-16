@@ -1,0 +1,52 @@
+[
+    {
+        "sigilId": "stinky",
+        "name": "stinky",
+        "description": "Lowers the attack value of the opposing card by 1"
+    },
+    {
+        "sigilId": "leap",
+        "name": "mighty leap",
+        "description": "Blocks the airborne sigil of the opposing card, as if it didn't have it"
+    },
+    {
+        "sigilId": "airborne",
+        "name": "airborne",
+        "description": "Ignores the opposing creature and attacks your opponent directly"
+    },
+    {
+        "sigilId": "bistrike",
+        "name": "bifurcated",
+        "description": "Attacks only to the left and to the right of the space a normal creature would attack"
+    },
+    {
+        "sigilId": "tristrike",
+        "name": "trifurcated",
+        "description": "Attacks a space in front and to the both sides of that space"
+    },
+    {
+        "sigilId": "deathTouch",
+        "name": "Touch of death",
+        "description": "A card damaged by this creature perishes instantly"
+    },
+    {
+        "sigilId": "noKill",
+        "name": "Unkillable",
+        "description": "When this creature perishes, it comes back to your hand"
+    },
+    {
+        "sigilId": "ant",
+        "name": "Ants",
+        "description": "The attack value of this card is the number of ants on your side"
+    },
+    {
+        "sigilId": "fledgeling",
+        "name": "Fledgeling",
+        "description": "After a turn passes, this card transforms into an older one"
+    },
+    {
+        "sigilId": "antSpawner",
+        "name": "ant spawner",
+        "description": "When this card is played, a worker ant is created in your hand"
+    }
+]

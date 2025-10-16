@@ -1,0 +1,283 @@
+[
+    {
+        "type": "beastly",
+        "cardStats": [
+            {
+                "cardId": "squirrel",
+                "attack": 0,
+                "defence": 1,
+                "sigils": [],
+                "name": "squirrel",
+                "cost": {
+                    "type": "free"
+                },
+                "terrain": false,
+                "hidden": true
+            },
+            {
+                "cardId": "stoat",
+                "attack": 1,
+                "defence": 3,
+                "sigils": [],
+                "name": "stoat",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "stinkbug",
+                "attack": 1,
+                "defence": 2,
+                "sigils": [
+                    "stinky"
+                ],
+                "name": "stinkbug",
+                "cost": {
+                    "type": "bones",
+                    "amount": 4
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "frog",
+                "attack": 1,
+                "defence": 2,
+                "sigils": [
+                    "leap"
+                ],
+                "name": "bullfrog",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "wolfCub",
+                "attack": 1,
+                "defence": 1,
+                "sigils": [
+                    "fledgeling"
+                ],
+                "name": "wolf cub",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "wolf",
+                "attack": 3,
+                "defence": 2,
+                "sigils": [],
+                "name": "wolf",
+                "cost": {
+                    "type": "blood",
+                    "amount": 2
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "sparrow",
+                "attack": 1,
+                "defence": 2,
+                "sigils": [
+                    "airborne"
+                ],
+                "name": "sparrow",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "ravenEgg",
+                "attack": 0,
+                "defence": 2,
+                "sigils": [
+                    "fledgeling"
+                ],
+                "name": "raven egg",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "raven",
+                "attack": 2,
+                "defence": 3,
+                "sigils": [
+                    "airborne"
+                ],
+                "name": "raven",
+                "cost": {
+                    "type": "blood",
+                    "amount": 2
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "mantis",
+                "attack": 1,
+                "defence": 1,
+                "sigils": [
+                    "bistrike"
+                ],
+                "name": "mantis",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "mantisGod",
+                "attack": 1,
+                "defence": 1,
+                "sigils": [
+                    "tristrike"
+                ],
+                "name": "mantis god",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "terrain": false,
+                "hidden": false
+            },
+            {
+                "cardId": "adder",
+                "attack": 1,
+                "defence": 1,
+                "sigils": [
+                    "deathTouch"
+                ],
+                "name": "adder",
+                "cost": {
+                    "type": "blood",
+                    "amount": 2
+                },
+                "hidden": false,
+                "terrain": false
+            },
+            {
+                "cardId": "cockroach",
+                "attack": 1,
+                "defence": 1,
+                "sigils": [
+                    "noKill"
+                ],
+                "name": "cockroach",
+                "cost": {
+                    "type": "bones",
+                    "amount": 4
+                },
+                "hidden": false,
+                "terrain": false
+            },
+            {
+                "cardId": "grizzly",
+                "attack": 4,
+                "defence": 6,
+                "sigils": [],
+                "name": "grizzly",
+                "cost": {
+                    "type": "blood",
+                    "amount": 3
+                },
+                "hidden": false,
+                "terrain": false
+            },
+            {
+                "cardId": "skunk",
+                "attack": 0,
+                "defence": 3,
+                "sigils": [
+                    "stinky"
+                ],
+                "name": "skunk",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "hidden": false,
+                "terrain": false
+            },
+            {
+                "cardId": "ant",
+                "attack": "X",
+                "defence": 2,
+                "sigils": [
+                    "ant"
+                ],
+                "name": "Worker ant",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "hidden": false,
+                "terrain": false
+            },
+            {
+                "cardId": "flyingAnt",
+                "attack": "X",
+                "defence": 1,
+                "sigils": [
+                    "ant",
+                    "airborne"
+                ],
+                "name": "Flying ant",
+                "cost": {
+                    "type": "blood",
+                    "amount": 1
+                },
+                "hidden": false,
+                "terrain": false
+            },
+            {
+                "cardId": "antQueen",
+                "attack": "X",
+                "defence": 3,
+                "sigils": [
+                    "ant",
+                    "antSpawner"
+                ],
+                "name": "Ant Queen",
+                "cost": {
+                    "type": "blood",
+                    "amount": 2
+                },
+                "hidden": false,
+                "terrain": false
+            },
+            {
+                "cardId": "coyote",
+                "attack": 2,
+                "defence": 1,
+                "sigils": [],
+                "name": "coyote",
+                "cost": {
+                    "type": "bones",
+                    "amount": 4
+                },
+                "hidden": false,
+                "terrain": false
+            }
+        ]
+    }
+]

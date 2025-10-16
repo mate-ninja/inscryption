@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="PL-pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="card_handler.css">
+    <title>Deck Selector</title>
+    <link rel="shortcut icon" href="assets/icons/game_icon.png" type="image/x-icon">
+    <style type="text/css"></style>
+</head>
+<body>
+    <section id="blocker">
+        Loading assets...
+    </section>
+    <input type="button" value="Choose host" id="backButton">
+    <input type="button" value="play" id="sendButton">
+    <main>
+        <section id="leftPanel">
+            <p id="nameSelect">Player name: <input id="nameInput" type="text" name="username" autocomplete="off" autocorrect="off"></p>
+            <section id="deckView">
+                <p class="desc">Your Deck:</p>
+                <section id="deckDisplay">
+
+                </section>
+            </section>
+            <section id="secondDeck">
+                <p class="desc">Your Side Deck:</p>
+                <select name="sideDeck" id="sideDeckSel">
+                    <option value="sq">10 Squirrels</option>
+                </select>
+                <div id="sideDeckPreview"></div>
+            </section>
+        </section>
+        <section id="rightPanel">
+            <section id="inpedia">
+                <div class="inpediaInfo">
+                    <p>INFO</p>
+                    <p>hover over a card</p>
+                </div>
+            </section>
+            <section id="deckSelector">
+                <p>Possible Cards: </p>
+                <div id="cardChoices"></div>
+            </section>
+        </section>
+    </main>
+    <script src="card_handler.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

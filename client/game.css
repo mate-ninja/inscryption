@@ -1,0 +1,430 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: leshy-font;
+}
+
+body{
+    overflow: hidden;
+}
+
+#blocker{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    z-index: 100;
+    font-size: 100px;
+    user-select: none;
+}
+
+.glitch{
+    position: absolute;
+    background-attachment: fixed;
+    background: url(assets/board/glitch.png);
+}
+
+#sacrifice{
+    display: none;
+    position: absolute;
+    pointer-events: none;
+    background-image: url(assets/icons/sacrifice.png);
+    width: 64px;
+    height: 64px;
+    background-size: contain;
+    z-index: 10;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    justify-content: space-between;
+    gap: 0;
+    user-select: none;
+}
+
+#leftPanel{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+#values{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    border: 5px rgb(81, 81, 81) solid;
+    background-color: gray;
+    font-size: 26px;
+}
+
+#values p{
+    padding: 10px;
+}
+
+#moxCount{
+    width: 100%;
+    background-color: gray;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#energyCount{
+    width: 100%;
+    height: 100%;
+    background-color: gray;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.energy{
+    width: 10%;
+    height: 90%;
+    min-height: 100px;
+    min-width: 15px;
+    background-color: rgb(38, 149, 149);
+    border: 5px rgb(86, 86, 86) solid;
+    position: relative;
+}
+
+.energy::after{
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    height: 10px;
+    width: 40%;
+    background-color: rgb(86, 86, 86);
+    transform: translateX(-50%);
+}
+
+.energy.enabled{
+    background-color: rgb(40, 239, 239);
+}
+
+#boneCount {
+    width: 100%;
+    background-color: gray;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#boneCount{
+    color: white;
+    font-size: 3em;
+}
+
+#bloodCount {
+    width: 100%;
+    background-color: gray;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#bloodCount .bloodIndicator{
+    min-width: 64px;
+    max-width: 64px;
+    min-height: 64px;
+    max-height: 64px;
+    background-image: url(assets/icons/blood_disabled.png);
+}
+
+#bloodCount .bloodIndicator.active{
+    background-image: url(assets/icons/blood.png);
+}
+
+#scale{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-image: url(assets/board/tableWood.png);
+    background-position: 0 50px;
+}
+
+#turnP{
+    color: #ff5200;
+    font-size: 40px;
+}
+
+#arrow{
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    width: 4%;
+    height: 40px;
+    transform: translateX(-50%);
+    background-color: gray;
+    z-index: 1;
+    transition: left 0.2s;
+}
+
+#arrow::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 100%;
+    width: 40%;
+    height: 20px;
+    transform: translateX(-50%) rotateZ(45deg);
+    background-color: gray;
+}
+
+#arrow::before{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40%;
+    height: 20px;
+    transform: translateX(-50%) rotateZ(-45deg);
+    background-color: gray;
+}
+
+.scaleBody{
+    position: relative;
+    width: 80%;
+    height: 20%;
+    display: grid;
+    grid-template-columns: repeat(11, 1fr);
+    gap: 0;
+}
+
+.scaleBody .part{
+    position: relative;
+    background-color: goldenrod;
+    border-right: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scaleBody .part:nth-child(2){
+    background-color: rgb(210, 74, 29);
+}
+
+.scaleBody .part:nth-child(7){
+    background-color: rgb(255, 202, 69);
+}
+
+.scaleBody .part:last-child {
+    border-right: none;
+    background-color: rgb(177, 210, 29);
+}
+
+#tools{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: space-between;
+    background-image: url(assets/board/tableWood.png);
+    background-position: 0 150px;
+}
+
+#tools div{
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+#knife{
+    background-image: url(assets/board/knife.png);
+}
+
+#bell{
+    background-image: url(assets/board/bell.png);
+}
+
+#middle{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#enemyCards{
+    width: 100%;
+    height: 50%;
+    background-image: url(assets/board/tableWood.png);
+    background-position: 0 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+}
+
+#enemyCards .cardRev{
+    position: absolute;
+    top: auto;
+}
+
+/*#enemySlots .card{
+    transform: rotate(180deg);
+}*/
+
+#myCards{
+    width: 100%;
+    height: 100%;
+    background-image: url(assets/board/tableWood.png);
+    background-position: 0 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    position: relative;
+}
+
+#myCards .card{
+    position: absolute;
+    top: auto;
+    animation: flow-down 0.2s ease-out forwards;
+    transform: translateX(-50%);
+    z-index: 0;
+}
+
+#myCards .card:hover{
+    z-index: 2;
+    animation-name: flow-up;
+}
+
+#myCards .card.selected{
+    border: 2px blue solid;
+    animation-name: flow-up;
+}
+
+#board{
+    width: fit-content;
+    height: fit-content;
+    background-image: url(assets/board/tableWood.png);
+}
+
+#rightPanel{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#drawingDecks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-image: url(assets/board/tableWood.png);
+    background-position: 0 350px;
+}
+
+#drawingDecks div{
+    height: 100%;
+    width: 40%;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    color: white;
+    font-size: 1.5rem;
+}
+
+#normalDeck{
+    background-image: url(assets/cards/normal_back.png);
+}
+
+#sideDeck{
+    background-image: url(assets/cards/squirrel_back.png);
+}
+
+#logs{
+    background-color: rgb(81, 81, 81);
+    padding: 10px;
+    overflow-y: scroll;
+}
+
+.slot{
+    width: 175px;
+    height: 250px;
+    margin: 10px;
+    border: 2px #ff5200 dashed;
+}
+
+.slot.empty{
+    background-image: url(assets/board/slot.png);
+    background-size: 100%;
+    transition: background-image 0.2s, border 0.2s;
+}
+
+#enemySlots .slot.empty{
+    transform: rotate(180deg);
+}
+
+.slot.empty:hover{
+    border: 2px orange dashed;
+    background-image: url(assets/board/slotHover.png);
+}
+
+#mySlots .slot.empty{
+    cursor: s-resize;
+}
+
+#enemySlots, #mySlots{
+    display: flex;
+}
+
+#drawingDecks{
+    height: 100%;
+    width: 100%;
+}
+
+#logs{
+    border: 3px black solid;
+    height: 50%;
+    width: 100%;
+    user-select: text;
+}
+
+@font-face {
+    font-family: 'leshy-font';
+    src: url(assets/fonts/HEAVYWEI.TTF) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@keyframes flow-down {
+    0%{
+        transform: translateY(-20%);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+
+@keyframes flow-up {
+    0%{
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-20%);
+    }
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="PL-pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="card_handler.css">
+    <link rel="stylesheet" href="game.css">
+    <title>Inscryption</title>
+    <link rel="shortcut icon" href="assets/icons/game_icon.png" type="image/x-icon">
+</head>
+<body>
+    <section id="blocker">
+        Loading assets...
+    </section>
+    <div id="sacrifice"></div>
+    <main>
+        <section id="leftPanel">
+            <section id="values">
+                <div id="moxCount">
+                    <img id="orangeMox" src="assets/board/orange_mox_disabled.png">
+                    <img id="greenMox" src="assets/board/green_mox_disabled.png">
+                    <img id="blueMox" src="assets/board/blue_mox_disabled.png">
+                </div>
+                <div id="energyCount">
+                    <div class="energy"></div>
+                    <div class="energy"></div>
+                    <div class="energy"></div>
+                    <div class="energy"></div>
+                    <div class="energy"></div>
+                    <div class="energy"></div>
+                </div>
+                <div id="boneCount">
+                    <img src="assets/board/bones.png">
+                    <p id="boneNumber">0</p>
+                </div>
+                <div id="bloodCount">
+                    <div class="bloodIndicator"></div>
+                    <div class="bloodIndicator"></div>
+                    <div class="bloodIndicator"></div>
+                    <div class="bloodIndicator"></div>
+                </div>
+            </section>
+            <section id="scale">
+                <p id="turnP">Current turn: 1</p>
+                <div class="scaleBody">
+                    <div id="arrow"></div>
+                    <div class="part">-5</div>
+                    <div class="part">-4</div>
+                    <div class="part">-3</div>
+                    <div class="part">-2</div>
+                    <div class="part">-1</div>
+                    <div class="part">0</div>
+                    <div class="part">1</div>
+                    <div class="part">2</div>
+                    <div class="part">3</div>
+                    <div class="part">4</div>
+                    <div class="part">5</div>
+                </div>
+            </section>
+            <section id="tools">
+                <div id="knife"></div>
+                <div id="bell"></div>
+            </section>
+        </section>
+        <section id="middle">
+            <section id="enemyCards"></section>
+            <section id="board">
+                <div id="enemySlots">
+                    <div class="slot"></div>
+                    <div class="slot"></div>
+                    <div class="slot"></div>
+                    <div class="slot"></div>
+                </div>
+                <div id="mySlots">
+                    <div class="slot"></div>
+                    <div class="slot"></div>
+                    <div class="slot"></div>
+                    <div class="slot"></div>
+                </div>
+            </section>
+            <section id="myCards"></section>
+        </section>
+        <section id="rightPanel">
+            <section id="inpedia">
+                <div class="inpediaInfo">
+                    <p>INFO</p>
+                    <p>hover over a card</p>
+                </div>
+            </section>
+            <section id="drawingDecks">
+                <div id="normalDeck">10</div>
+                <div id="sideDeck">10</div>
+            </section>
+            <section id="logs">
+                <p id="logP">Log</p>
+            </section>
+        </section>
+    </main>
+    <script src="card_handler.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

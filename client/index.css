@@ -1,0 +1,188 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: leshy-font;
+}
+
+#blocker{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    z-index: 100;
+    font-size: 100px;
+    user-select: none;
+}
+
+#backButton{
+    font-family: sans-serif;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 20px;
+    background-color: white;
+    color: gray;
+    border: black 2px solid;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+#sendButton{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 30px;
+    background-color: black;
+    color: #ff5200;
+    border: #ff5200 2px solid;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+#sendButton:hover{
+    color: black;
+    border-color: black;
+    background-color: #ff5200;
+}
+
+main{
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+    justify-content: space-between;
+    gap: 0;
+    user-select: none;
+}
+
+#leftPanel{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+#nameSelect{
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    font-size: 27px;
+    color: #ff5200;
+    background-color: rgb(48, 48, 48);
+    width: 100%;
+}
+
+#nameSelect input{
+    border: 3px #ff5200 solid;
+    border-radius: 10px;
+    font-size: 20px;
+    padding: 5px;
+    color: #ff5200;
+}
+
+#nameSelect input:focus{
+    outline: none; 
+}
+
+#deckDisplay{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#deckView, #secondDeck{
+    width: 100%;
+    height: 100%;
+    background-image: url(assets/board/tableWood.png);
+    display: flex;
+    padding: 10px;
+    align-items: center;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+#secondDeck select{
+    font-size: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    border: 3px #ff5200 solid;
+    outline: none;
+    padding: 5px 10px;
+}
+
+.count{
+    position: absolute;
+    bottom: 50%;
+    right: 15px;
+    color: white;
+    font-size: 30px;
+}
+
+#secondDeck select:focus-visible{
+    outline: none;
+}
+
+
+#deckView, #secondDeck p{
+    color: #ff5200;
+    font-size: 30px;
+}
+
+#rightPanel{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+}
+
+#deckSelector{
+    width: 100%;
+    height: 100%;
+    background-color: gray;
+    border: 5px lightgray solid;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    overflow-y: auto;
+}
+
+#deckSelector p{
+    font-size: 28px;
+}
+
+#cardChoices{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+@font-face {
+    font-family: 'leshy-font';
+    src: url(assets/fonts/HEAVYWEI.TTF) format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
